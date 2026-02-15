@@ -1,0 +1,195 @@
+:root {
+    --primary: #198754;
+    --secondary: #0d6efd;
+    --light: #f8f9fa;
+    --dark: #222;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+}
+
+/* HEADER */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-link {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--dark);
+}
+
+.nav-link.btn {
+    background: var(--primary);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(120deg, #198754, #0d6efd);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero button {
+    margin-top: 25px;
+    padding: 14px 32px;
+    background: white;
+    color: var(--secondary);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+    padding: 100px 60px;
+    text-align: center;
+}
+
+.light {
+    background: white;
+}
+
+.section h2 {
+    font-size: 32px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    border: 2px solid #000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.35s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    background: linear-gradient(135deg, #198754, #0d6efd);
+    color: white;
+    transform: translateY(-10px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.25);
+}
+
+.card:hover h3,
+.card:hover p {
+    color: white;
+}
+
+/* FORM RDV FLOATING LABEL */
+form {
+    max-width: 420px;
+    margin: auto;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 14px 12px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    background: transparent;
+    font-size: 15px;
+}
+
+.input-group label {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    background: white;
+    padding: 0 6px;
+    color: #666;
+    transform: translateY(-50%);
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: var(--secondary);
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label,
+.input-group select:focus + label,
+.input-group select:valid + label {
+    top: -8px;
+    font-size: 12px;
+    color: var(--secondary);
+}
+
+/* BUTTON */
+button {
+    background: var(--secondary);
+    color: white;
+    padding: 12px;
+    border: none;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .section {
+        padding: 80px 25px;
+    }
+}
